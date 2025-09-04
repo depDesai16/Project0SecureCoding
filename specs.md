@@ -3,7 +3,7 @@
 ## Analysis:
 - Created a simple login page using Flask
 - Username: *admin*
-- Password: *password123*
+- Password: *password321*
 - Uses session based authentication
 - HTML templates styled with Bootstrap
 
